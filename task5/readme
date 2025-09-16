@@ -1,0 +1,2 @@
+in name space depi the resource quota restrict that max 1pod and one dep
+so we have 3 replica put k8s enforce this limit to one pod 

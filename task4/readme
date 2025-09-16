@@ -1,0 +1,3 @@
+we can make pod contain more than one container 
+put if two container listen on same port one run and the other is crashbackoff
+we need to change port for one container in order to run them

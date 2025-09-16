@@ -1,0 +1,5 @@
+when the pod deleted the kube controller manager notice that the desired state not equal current state
+and try to create the pod instead of deleted one 
+
+feature of deployment over replicaset is that 
+in deployment we can easily roll back when we get crash back off
